@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-28T04:53:18.597652+00:00",
+  "updated_at": "2026-12-01T12:00:55.305169+00:00",
   "source": "Alpha Vantage GLOBAL_QUOTE",
   "prices": {
-    "VOO": 669.79,
-    "FSKAX": 198.1,
-    "SCHD": 35.67,
-    "VXUS": 79.52,
-    "MU": 646.95
+    "VOO": 672.84,
+    "FSKAX": 202.57,
+    "SCHD": 35.44,
+    "VXUS": 80.08,
+    "MU": 690.46
   },
   "errors": {}
 }
