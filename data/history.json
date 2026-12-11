@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:26:44.833452+00:00",
+  "updated_at": "2026-12-11T12:13:36.963433+00:00",
   "snapshots": [
     {
       "date": "2026-07-17",
@@ -1905,6 +1905,24 @@
         "VOO": 13352.24,
         "SCHD": 19184.18,
         "VXUS": 13482.17
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "captured_at": "2026-12-11T12:13:36.963433+00:00",
+      "tracked_assets": 1204003.68,
+      "brokerage_value": 73915.99,
+      "brokerage_cost_basis": 67050.83,
+      "brokerage_gain_loss": 6865.16,
+      "hys_value": 205000.0,
+      "mu_value": 102916.65,
+      "mu_shares": 145.0,
+      "retirement_401k_value": 822171.04,
+      "holdings": {
+        "FSKAX": 29165.64,
+        "VOO": 12964.35,
+        "SCHD": 18731.57,
+        "VXUS": 13054.43
       }
     }
   ]
